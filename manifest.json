@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "FriendsOnly for Instagram",
+  "version": "1.0.0",
+  "description": "Instagram without the rabbit holes: no Explore, Reels feed or global search. DMs, friends' posts, stories and posting keep working.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["friends-only.user.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

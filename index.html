@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FriendsOnly for Instagram — install</title>
+  <style>
+    :root { color-scheme: light dark; --fg: #111; --bg: #fafafa; --card: #fff; --line: rgba(0,0,0,.1); --muted: #666; }
+    @media (prefers-color-scheme: dark) { :root { --fg: #f2f2f2; --bg: #0b0b0b; --card: #181818; --line: rgba(255,255,255,.12); --muted: #9a9a9a; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--fg); background: var(--bg); }
+    main { max-width: 640px; margin: 0 auto; padding: 40px 20px 64px; }
+    h1 { font-size: 30px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -.01em; }
+    .lede { color: var(--muted); margin: 0 0 28px; }
+    .install { display: inline-block; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 600; padding: 13px 22px; border-radius: 12px; }
+    .url { display: block; margin-top: 10px; font: 13px ui-monospace, Menlo, monospace; color: var(--muted); word-break: break-all; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-top: 16px; }
+    h2 { font-size: 17px; margin: 0 0 8px; }
+    ol { margin: 0; padding-left: 20px; }
+    li + li { margin-top: 6px; }
+    .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+    ul.does { margin: 0 0 4px; padding-left: 20px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>FriendsOnly for Instagram</h1>
+  <p class="lede">Instagram in your browser, minus Explore, the Reels feed and global search. Messages, your friends' posts and stories, and posting all keep working.</p>
+
+  <a class="install" id="install" href="friends-only.user.js">Install the script</a>
+  <span class="url" id="url"></span>
+
+  <section>
+    <h2>iPhone / iPad (Safari)</h2>
+    <ol>
+      <li>Install the free <b>Userscripts</b> app from the App Store and open it once.</li>
+      <li>Settings → Apps → Safari → Extensions → <b>Userscripts</b>: turn it on and set instagram.com (or All Websites) to <b>Allow</b>.</li>
+      <li>Open this page in Safari, tap <b>Install the script</b>, then tap the <b>ᴀA</b> / puzzle icon in the address bar → Userscripts → <b>Install</b>.</li>
+      <li>Open <b>instagram.com</b> in Safari and log in.</li>
+    </ol>
+    <p class="note">Chrome on iPhone can't run extensions, so use Safari. If you add Instagram to your Home Screen, turn off “Open as Web App” so it opens in Safari, where the script runs.</p>
+  </section>
+
+  <section>
+    <h2>Mac (Safari)</h2>
+    <ol>
+      <li>Install <b>Userscripts</b> from the Mac App Store and open it once.</li>
+      <li>Safari → Settings → Extensions → tick <b>Userscripts</b>, and allow it on instagram.com.</li>
+      <li>Click <b>Install the script</b> above, then the Userscripts toolbar button → <b>Install</b>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Chrome, Edge, Brave or Firefox (computer)</h2>
+    <ol>
+      <li>Install <b>Tampermonkey</b> (or Violentmonkey) from your browser's extension store.</li>
+      <li>Chrome/Edge only: open the extensions page → Tampermonkey → Details → turn on <b>Allow User Scripts</b>.</li>
+      <li>Click <b>Install the script</b> above and confirm.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Android</h2>
+    <ol>
+      <li>Chrome for Android doesn't support extensions, so install <b>Firefox</b>.</li>
+      <li>In Firefox: menu → Extensions → add <b>Tampermonkey</b> (or Violentmonkey).</li>
+      <li>Open this page in Firefox, tap <b>Install the script</b> and confirm.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What it does</h2>
+    <ul class="does">
+      <li>Explore, the Reels feed, hashtag pages and global search are blocked.</li>
+      <li>Your home feed is switched to <b>Following</b>: only accounts you follow, newest first, with suggestions and ads hidden.</li>
+      <li>A post or reel sent to you in DMs opens on its own. You can't swipe or scroll on to other ones.</li>
+      <li>The <b>people button</b> (bottom right) opens your Following list, which has its own search box, so you can still find friends.</li>
+      <li>Posting, stories, DMs and friends' profiles work as normal.</li>
+    </ul>
+  </section>
+</main>
+<script>
+  // Show the full install link so it can be copied into another browser.
+  var a = document.getElementById('install');
+  document.getElementById('url').textContent = a.href;
+</script>
+</body>
+</html>
